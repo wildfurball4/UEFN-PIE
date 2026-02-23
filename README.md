@@ -19,6 +19,7 @@ Once everything is set up you just need to have fiddler and Nenonite open to pla
 Equip items by adding to the Inventory Items to Grant in the Editor Preferences in Save The World Cheats or Battle Royale Settings depending on gamemode.
 
 ## Notes
+- if your trying to load up the battle royale map, just put this in console when you enter to frontend: "open wildestate_terrain?game=/ValkyriePIE/BattleRoyale/BattleRoyale_GameMode.BattleRoyale_GameMode_C"
 - 24.20 is the best version for PIE.
 - Save the World Gamemode doesn't work on 30.XX builds
 - Crouching/Sliding doesn't work on Chapter 5 builds
