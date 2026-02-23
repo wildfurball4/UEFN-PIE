@@ -4,7 +4,3 @@
  Select Your Fortnite Version From The Branch Selector 
 
  NOTE: All Manifest's (Except For Latest) Have Been Nuked And No Longer Possible To Download
-
-
-![image](https://github.com/user-attachments/assets/9d6019b6-b9e4-4e62-9653-a933c30cc9de)
-
