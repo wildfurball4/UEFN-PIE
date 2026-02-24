@@ -5,7 +5,7 @@ Allows you to go ingame using UEFN on Save the World and Battle Royale gamemodes
 
 tldr it's carbon but in editor instead
 
-1. Download [38.11 + UEFN](https://builds.fortforge.dev/builds/chapter-6/the-simpsons).
+1. Download [38.11](https://buzzheavier.com/qfwy08crhvo2).
 2. Download UEFN-PIE's code as a ZIP and extract it to the same location your Fortnite folder (merging FortniteGame folders).
 3. Download [xdelta](https://www.romhacking.net/download/utilities/598/) and set "chapter7endeventpie_Exe.xdelta" as the patch and UnrealEditorFortnite-Win64-Shipping.exe in "FortniteGame/Binaries/Win64" as the Source File, and after that then set "chapter7endeventpie_Engine.xdelta" as the patch and UnrealEditorFortnite-Engine-Win64-Shipping.dll in "FortniteGame/Binaries/Win64" as the Source File, and then set "chapter7endeventpie_Common.xdelta" as the patch and UnrealEditorFortnite-Common-Win64-Shipping.dll in "FortniteGame/Binaries/Win64" as the Source File.
 4. Download [Fiddler Classic](https://www.telerik.com/download/fiddler), once Fiddler is set up copy the contents of FiddlerScript.txt and paste it into the FiddlerScript tab inside Fiddler, go into Tools -> Options -> HTTPS and make sure Capture HTTPS CONNECTs, Decrypt HTTPS traffic, Ignore server certificate errors (unsafe) are all checked, then click Actions and Trust Root Certificate clicking yes when prompted.
