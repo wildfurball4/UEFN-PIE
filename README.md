@@ -5,8 +5,8 @@ Allows you to go ingame using UEFN on Save the World and Battle Royale gamemodes
 
 tldr it's carbon but in editor instead
 
-1. Download [38.11](https://buzzheavier.com/qfwy08crhvo2).
-2. Download [UEFN for 38.11](https://buzzheavier.com/t64j4gemxbrh).
+1. Download [38.11](https://gofile.io/d/QUH7cf).
+2. Download [UEFN for 38.11](https://gofile.io/d/QUH7cf).
 3. Download UEFN-PIE's code as a ZIP and extract it to the same location your Fortnite folder (merging FortniteGame folders).
 4. Download [xdelta](https://www.romhacking.net/download/utilities/598/) and set "chapter7endeventpie_Exe.xdelta" as the patch and UnrealEditorFortnite-Win64-Shipping.exe in "FortniteGame/Binaries/Win64" as the Source File, and after that then set "chapter7endeventpie_Engine.xdelta" as the patch and UnrealEditorFortnite-Engine-Win64-Shipping.dll in "FortniteGame/Binaries/Win64" as the Source File, and then set "chapter7endeventpie_Common.xdelta" as the patch and UnrealEditorFortnite-Common-Win64-Shipping.dll in "FortniteGame/Binaries/Win64" as the Source File.
 5. make sure you rename the patch files to its original names!!
